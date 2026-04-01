@@ -6,6 +6,6 @@ pytest-cov==2.2.1
 nagiosplugin==1.2.4
 beautifulsoup4==4.4.1
 lxml==3.6.0
-requests==2.10.0
+requests==2.33.0
 responses==0.5.1
 wheel==0.29.0
